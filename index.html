@@ -72,7 +72,7 @@ section{padding:80px 0}
 .tab[aria-selected=true]{background:var(--gold);color:#1b1405;border-color:var(--gold);font-weight:700}
 .player{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;min-height:200px}
 .player iframe{width:100%;border:0;border-radius:10px;display:block}
-.yt{position:relative;aspect-ratio:16/9}.yt iframe{position:absolute;inset:0;height:100%}
+.ytg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.ytg figcaption{font-family:system-ui,sans-serif;font-size:.9rem;color:var(--mut);padding:8px 2px 0}.yt{position:relative;aspect-ratio:16/9}.yt iframe{position:absolute;inset:0;height:100%}
 .links{margin-top:14px;font-family:system-ui,sans-serif;font-size:.9rem;color:var(--mut)}
 .links a{color:var(--gold)}
 /* vídeos */
@@ -111,6 +111,7 @@ section{padding:80px 0}
 footer{padding:26px 0;text-align:center;color:var(--mut);font:.82rem system-ui,sans-serif;background:#04120f}
 .wa-float{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#06310f;font:700 .95rem system-ui,sans-serif;text-decoration:none;padding:12px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
 @media(max-width:820px){
+ .ytg{grid-template-columns:1fr}
  .vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px}.vid{flex:0 0 78%;scroll-snap-align:center}
  .hero .wrap{padding-left:20px}.hero h1,.hero p,.hero .cta{max-width:100%}.hero p{max-width:100%}.hero h1 span{font-size:.4em}
  .menu-btn{display:block}
@@ -283,7 +284,7 @@ mn.onclick=e=>{if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttr
 // players
 const P={
  spotify:'<iframe title="Ronaldo Martins no Spotify" src="https://open.spotify.com/embed/artist/0eWz4eKGtdTQbjFtWCPjwh?theme=0" height="352" allow="encrypted-media; clipboard-write" loading="lazy"></iframe>',
- youtube:'<div class="yt"><iframe title="Vídeos de Ronaldo Martins no YouTube" src="https://www.youtube.com/embed/videoseries?list=UUYq4blHFle4P8fWseF0hkzw" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>',
+ youtube:'<div class="ytg"><figure><div class="yt"><iframe title="Quiosque da Globo" src="https://www.youtube-nocookie.com/embed/qZdflNPSUzA" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><figcaption>Quiosque da Globo</figcaption></figure><figure><div class="yt"><iframe title="Igreja Batista do Recreio" src="https://www.youtube-nocookie.com/embed/jb5X0NhucMo" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><figcaption>Igreja Batista do Recreio</figcaption></figure><figure><div class="yt"><iframe title="Depoimento da Helen Ganzarole" src="https://www.youtube-nocookie.com/embed/cZ2rjvIxQrM" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><figcaption>Depoimento da Helen Ganzarole</figcaption></figure></div>',
  soundcloud:'<iframe title="Ronaldo Martins no SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/ronaldo-martins-saxofonista&color=%23d9a94f&auto_play=false&hide_related=true&show_comments=false&show_user=true&visual=false" height="352" loading="lazy"></iframe>'
 };
 const pl=document.getElementById('player'),tabs=[...document.querySelectorAll('.tab')];
