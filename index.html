@@ -93,6 +93,17 @@ section{padding:80px 0}
 .lb.on{display:flex}
 .lb img{max-height:90vh;max-width:92vw;border-radius:8px}
 .lb button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;font-size:2.2rem;cursor:pointer}
+/* e-books */
+.ebooks{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.eb{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.eb .media{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;align-items:center;margin-bottom:16px}
+.eb img{width:100%;height:auto;filter:drop-shadow(0 14px 22px rgba(0,0,0,.45))}
+.eb h3{color:var(--gold);font-size:1.3rem;line-height:1.25;margin-bottom:6px}
+.eb p{color:#dbe7e5;font-family:system-ui,sans-serif;font-size:.92rem;margin-bottom:16px;flex:1}
+.eb video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000;display:block}
+.eb small{display:block;font-family:system-ui,sans-serif;font-size:.75rem;color:var(--mut);margin-top:6px;text-align:center}
+.eb .btn{align-self:flex-start}
+.btn.buy{background:#f28c28;color:#1b0d00}
 /* contato */
 .contact{background:linear-gradient(rgba(7,29,32,.88),rgba(7,29,32,.95)),url(img/praia.jpg) center/cover}
 .contact .cols{align-items:start}
@@ -119,6 +130,7 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font:.82rem system-ui,s
  nav ul.open{display:flex}
  .cols{grid-template-columns:1fr;gap:36px}
  .gal{grid-template-columns:repeat(2,1fr)}
+ .ebooks{grid-template-columns:1fr}.eb{padding:16px}.eb .btn{align-self:stretch;text-align:center}
  .tour li{grid-template-columns:70px 1fr;}
  .tour li .btn{grid-column:1/-1;text-align:center}
  .bg1,.bg2{background-attachment:scroll}
@@ -138,6 +150,7 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font:.82rem system-ui,s
    <li><a href="#videos">Vídeos</a></li>
    <li><a href="#musica">Música</a></li>
    <li><a href="#galeria">Galeria</a></li>
+   <li><a href="#ebooks">E-books</a></li>
    <li><a href="#contato">Contato</a></li>
   </ul></nav>
  </div>
@@ -230,6 +243,27 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font:.82rem system-ui,s
    <button data-i="4"><img src="img/jardim.jpg" alt="Ronaldo tocando em jardim de casamento" loading="lazy"></button>
   </div>
   <p class="credit">Foto com os noivos: crédito ao fotógrafo Rafael Baranda (rafaelbaranda.com).</p>
+ </div>
+</section>
+
+<section id="ebooks" class="bg2">
+ <div class="wrap">
+  <h2>E-books para saxofonistas</h2>
+  <p class="sub">Material de estudo que eu uso e ensino. Compra segura pela Kiwify.</p>
+  <div class="ebooks">
+   <article class="eb">
+    <div class="media"><img src="img/ebook-frases.webp" alt="Mockup do e-book +150 Frases, encadernado em espiral" width="625" height="720" loading="lazy"><div><video controls playsinline preload="none" poster="video/vsl-frases.jpg"><source src="video/vsl-frases.mp4" type="video/mp4"></video><small>Assista à apresentação</small></div></div>
+    <h3>+150 Frases</h3>
+    <p>Frases para improvisar no sax, com MP3 de demonstração e playback em vários andamentos (BPM).</p>
+    <a class="btn buy" href="https://pay.kiwify.com.br/E4fFyMV" target="_blank" rel="noopener">Comprar o e-book</a>
+   </article>
+   <article class="eb">
+    <div class="media"><img src="img/ebook-arpejos.webp" alt="Mockup do e-book Guia Definitivo de Arpejos e Intervalos, encadernado em espiral" width="625" height="720" loading="lazy"><div><video controls playsinline preload="none" poster="video/vsl-arpejos.jpg"><source src="video/vsl-arpejos.mp4" type="video/mp4"></video><small>Assista à apresentação</small></div></div>
+    <h3>Guia Definitivo de Arpejos e Intervalos</h3>
+    <p>Arpejos e intervalos organizados para o saxofonista estudar a base da improvisação.</p>
+    <a class="btn buy" href="https://pay.kiwify.com.br/PBxtHHi" target="_blank" rel="noopener">Comprar o e-book</a>
+   </article>
+  </div>
  </div>
 </section>
 
